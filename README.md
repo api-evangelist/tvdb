@@ -1,4 +1,4 @@
-# TheTVDB (tvdb)
+# TheTVDB
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,82 +66,286 @@
 
 TheTVDB is a community-driven television and movie metadata database founded in 2006. It supplies structured metadata about hundreds of thousands of TV series, movies, people, artwork, awards, and related entities to media center applications, streaming guides, and entertainment apps worldwide. TheTVDB v4 API uses JWT bearer authentication and exposes REST endpoints for series, movies, people, artwork, awards, episodes, genres, languages, countries, companies, content ratings, search, seasons, and updates. Commercial usage requires either a subscriber-supported API key (each end user must maintain a $12/year TheTVDB subscription) or a negotiated commercial license based on company revenue tier.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/tvdb/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/tvdb/refs/heads/main/apis.yml)
+**Areas:** Entertainment · Movies · Television · Media Metadata · Public APIs · Video
 
-## Scope
+## TheTVDB on APIs.io
 
-- **Position:** Provider
-- **Access:** 3rd-Party
+Everything profiled for TheTVDB is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tvdb/](https://apis.io/providers/tvdb/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (29)
 
-- Entertainment
-- Movies
-- Television
-- Media Metadata
-- Public APIs
-- Video
+- [TheTVDB Artwork API](https://apis.io/apis/tvdb/tvdb-artwork-api/) — The Artwork API from TheTVDB — 2 operation(s) for artwork.
+- [TheTVDB Artwork Statuses API](https://apis.io/apis/tvdb/tvdb-artwork-statuses-api/) — The Artwork Statuses API from TheTVDB — 1 operation(s) for artwork statuses.
+- [TheTVDB Artwork Types API](https://apis.io/apis/tvdb/tvdb-artwork-types-api/) — The Artwork Types API from TheTVDB — 1 operation(s) for artwork types.
+- [TheTVDB Award Categories API](https://apis.io/apis/tvdb/tvdb-award-categories-api/) — The Award Categories API from TheTVDB — 2 operation(s) for award categories.
+- [TheTVDB Awards API](https://apis.io/apis/tvdb/tvdb-awards-api/) — The Awards API from TheTVDB — 3 operation(s) for awards.
+- [TheTVDB Characters API](https://apis.io/apis/tvdb/tvdb-characters-api/) — The Characters API from TheTVDB — 1 operation(s) for characters.
+- [TheTVDB Companies API](https://apis.io/apis/tvdb/tvdb-companies-api/) — The Companies API from TheTVDB — 3 operation(s) for companies.
+- [TheTVDB Content Ratings API](https://apis.io/apis/tvdb/tvdb-content-ratings-api/) — The Content Ratings API from TheTVDB — 1 operation(s) for content ratings.
+- [TheTVDB Countries API](https://apis.io/apis/tvdb/tvdb-countries-api/) — The Countries API from TheTVDB — 1 operation(s) for countries.
+- [TheTVDB Entity Types API](https://apis.io/apis/tvdb/tvdb-entity-types-api/) — The Entity Types API from TheTVDB — 1 operation(s) for entity types.
+- [TheTVDB Episodes API](https://apis.io/apis/tvdb/tvdb-episodes-api/) — The Episodes API from TheTVDB — 4 operation(s) for episodes.
+- [TheTVDB Favorites API](https://apis.io/apis/tvdb/tvdb-favorites-api/) — The Favorites API from TheTVDB — 1 operation(s) for favorites.
+- [TheTVDB Genders API](https://apis.io/apis/tvdb/tvdb-genders-api/) — The Genders API from TheTVDB — 1 operation(s) for genders.
+- [TheTVDB Genres API](https://apis.io/apis/tvdb/tvdb-genres-api/) — The Genres API from TheTVDB — 2 operation(s) for genres.
+- [TheTVDB InspirationTypes API](https://apis.io/apis/tvdb/tvdb-inspirationtypes-api/) — The InspirationTypes API from TheTVDB — 1 operation(s) for inspirationtypes.
+- [TheTVDB Languages API](https://apis.io/apis/tvdb/tvdb-languages-api/) — The Languages API from TheTVDB — 1 operation(s) for languages.
+- [TheTVDB Lists API](https://apis.io/apis/tvdb/tvdb-lists-api/) — The Lists API from TheTVDB — 5 operation(s) for lists.
+- [TheTVDB Login API](https://apis.io/apis/tvdb/tvdb-login-api/) — The Login API from TheTVDB — 1 operation(s) for login.
+- [TheTVDB Movie Statuses API](https://apis.io/apis/tvdb/tvdb-movie-statuses-api/) — The Movie Statuses API from TheTVDB — 1 operation(s) for movie statuses.
+- [TheTVDB Movies API](https://apis.io/apis/tvdb/tvdb-movies-api/) — The Movies API from TheTVDB — 6 operation(s) for movies.
+- [TheTVDB People API](https://apis.io/apis/tvdb/tvdb-people-api/) — The People API from TheTVDB — 4 operation(s) for people.
+- [TheTVDB People Types API](https://apis.io/apis/tvdb/tvdb-people-types-api/) — The People Types API from TheTVDB — 1 operation(s) for people types.
+- [TheTVDB Search API](https://apis.io/apis/tvdb/tvdb-search-api/) — The Search API from TheTVDB — 2 operation(s) for search.
+- [TheTVDB Seasons API](https://apis.io/apis/tvdb/tvdb-seasons-api/) — The Seasons API from TheTVDB — 5 operation(s) for seasons.
+- [TheTVDB Series API](https://apis.io/apis/tvdb/tvdb-series-api/) — The Series API from TheTVDB — 10 operation(s) for series.
+- [TheTVDB Series Statuses API](https://apis.io/apis/tvdb/tvdb-series-statuses-api/) — The Series Statuses API from TheTVDB — 1 operation(s) for series statuses.
+- [TheTVDB Source Types API](https://apis.io/apis/tvdb/tvdb-source-types-api/) — The Source Types API from TheTVDB — 1 operation(s) for source types.
+- [TheTVDB Updates API](https://apis.io/apis/tvdb/tvdb-updates-api/) — The Updates API from TheTVDB — 1 operation(s) for updates.
+- [TheTVDB User info API](https://apis.io/apis/tvdb/tvdb-user-info-api/) — The User info API from TheTVDB — 2 operation(s) for user info.
 
-## Timestamps
+### Published properties
 
-- **Created:** 2026-05-28
-- **Modified:** 2026-05-30
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### Agentic access (1)
 
-### TheTVDB v4 API
+Which operations an agent can call, which act, and which need a human in the loop.
 
-The TheTVDB v4 API is a REST API providing structured metadata for TV series, movies, people, artwork, awards, episodes, seasons, companies, content ratings, genres, languages, countries, and search. It uses JWT bearer authentication acquired via the /login endpoint with an API key (and optional subscriber PIN). The base URL is https://api4.thetvdb.com/v4 and tokens are valid for one month. The API surface covers 67 operations across 29 tag groups including Series, Movies, People, Artwork, Awards, Episodes, Genres, Languages, Countries, Companies, Content Ratings, Search, Seasons, Lists, Favorites, Updates, and User Info. TheTVDB recommends maintaining a local database copy or caching proxy for high-volume usage and using the /updates endpoint to stay in sync.
+- [Tvdb Agentic Access](https://apis.io/agentic-access/tvdb/tvdb-agentic-access/)
 
-- **Human URL:** [https://thetvdb.github.io/v4-api/](https://thetvdb.github.io/v4-api/)
-- **Base URL:** `https://api4.thetvdb.com/v4`
+#### JSON Schema (63)
 
-#### Tags
+The data models the API reads and writes.
 
-- Television
-- Movies
-- Metadata
-- Entertainment
+- [Alias](https://apis.io/schemas/tvdb/tvdb-alias/)
+- [ArtworkBaseRecord](https://apis.io/schemas/tvdb/tvdb-artwork-base-record/)
+- [ArtworkExtendedRecord](https://apis.io/schemas/tvdb/tvdb-artwork-extended-record/)
+- [ArtworkStatus](https://apis.io/schemas/tvdb/tvdb-artwork-status/)
+- [ArtworkType](https://apis.io/schemas/tvdb/tvdb-artwork-type/)
+- [AwardBaseRecord](https://apis.io/schemas/tvdb/tvdb-award-base-record/)
+- [AwardCategoryBaseRecord](https://apis.io/schemas/tvdb/tvdb-award-category-base-record/)
+- [AwardCategoryExtendedRecord](https://apis.io/schemas/tvdb/tvdb-award-category-extended-record/)
+- [AwardExtendedRecord](https://apis.io/schemas/tvdb/tvdb-award-extended-record/)
+- [AwardNomineeBaseRecord](https://apis.io/schemas/tvdb/tvdb-award-nominee-base-record/)
+- [Biography](https://apis.io/schemas/tvdb/tvdb-biography/)
+- [Character](https://apis.io/schemas/tvdb/tvdb-character/)
+- [Companies](https://apis.io/schemas/tvdb/tvdb-companies/)
+- [Company](https://apis.io/schemas/tvdb/tvdb-company/)
+- [CompanyRelationShip](https://apis.io/schemas/tvdb/tvdb-company-relation-ship/)
+- [CompanyType](https://apis.io/schemas/tvdb/tvdb-company-type/)
+- [ContentRating](https://apis.io/schemas/tvdb/tvdb-content-rating/)
+- [Country](https://apis.io/schemas/tvdb/tvdb-country/)
+- [Entity](https://apis.io/schemas/tvdb/tvdb-entity/)
+- [EntityType](https://apis.io/schemas/tvdb/tvdb-entity-type/)
+- [EntityUpdate](https://apis.io/schemas/tvdb/tvdb-entity-update/)
+- [EpisodeBaseRecord](https://apis.io/schemas/tvdb/tvdb-episode-base-record/)
+- [EpisodeExtendedRecord](https://apis.io/schemas/tvdb/tvdb-episode-extended-record/)
+- [FavoriteRecord](https://apis.io/schemas/tvdb/tvdb-favorite-record/)
+- [Favorites](https://apis.io/schemas/tvdb/tvdb-favorites/)
+- …and 38 more published on APIs.io
 
-#### Properties
+#### JSON Structure (63)
 
-- [Documentation](https://thetvdb.github.io/v4-api/)
-- [API Reference](https://thetvdb.github.io/v4-api/)
-- [Sign Up](https://thetvdb.com/api-information/signup)
-- [Authentication](https://thetvdb.github.io/v4-api/#/Login)
-- [GitHub Repository](https://github.com/thetvdb/v4-api)
-- [Postman](https://www.getpostman.com/collections/7a9397ce69ff246f74d0) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [OpenAPI](openapi/tvdb-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/tvdb.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/tvdb.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Spectral Rules](rules/tvdb-rules.yml)
-- [JSON-LD](json-ld/tvdb-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-- [Vocabulary](vocabulary/tvdb-vocabulary.yml)
-- [SDK](https://github.com/thetvdb/tvdb-v4-python)
-- [Integrations](https://github.com/thetvdb/metadata.tvshows.thetvdb.com.v4.python)
-- [Integrations](https://github.com/thetvdb/metadata.movies.thetvdb.com.v4.python)
-- [Issue Tracker](https://github.com/thetvdb/v4-api/issues)
+Data models expressed in JSON Structure.
 
-## Common Properties
+- [Tvdb Alias Structure](https://apis.io/json-structure/tvdb/tvdb-alias-structure/)
+- [Tvdb Artwork Base Record Structure](https://apis.io/json-structure/tvdb/tvdb-artwork-base-record-structure/)
+- [Tvdb Artwork Extended Record Structure](https://apis.io/json-structure/tvdb/tvdb-artwork-extended-record-structure/)
+- [Tvdb Artwork Status Structure](https://apis.io/json-structure/tvdb/tvdb-artwork-status-structure/)
+- [Tvdb Artwork Type Structure](https://apis.io/json-structure/tvdb/tvdb-artwork-type-structure/)
+- [Tvdb Award Base Record Structure](https://apis.io/json-structure/tvdb/tvdb-award-base-record-structure/)
+- [Tvdb Award Category Base Record Structure](https://apis.io/json-structure/tvdb/tvdb-award-category-base-record-structure/)
+- [Tvdb Award Category Extended Record Structure](https://apis.io/json-structure/tvdb/tvdb-award-category-extended-record-structure/)
+- [Tvdb Award Extended Record Structure](https://apis.io/json-structure/tvdb/tvdb-award-extended-record-structure/)
+- [Tvdb Award Nominee Base Record Structure](https://apis.io/json-structure/tvdb/tvdb-award-nominee-base-record-structure/)
+- [Tvdb Biography Structure](https://apis.io/json-structure/tvdb/tvdb-biography-structure/)
+- [Tvdb Character Structure](https://apis.io/json-structure/tvdb/tvdb-character-structure/)
+- [Tvdb Companies Structure](https://apis.io/json-structure/tvdb/tvdb-companies-structure/)
+- [Tvdb Company Relation Ship Structure](https://apis.io/json-structure/tvdb/tvdb-company-relation-ship-structure/)
+- [Tvdb Company Structure](https://apis.io/json-structure/tvdb/tvdb-company-structure/)
+- [Tvdb Company Type Structure](https://apis.io/json-structure/tvdb/tvdb-company-type-structure/)
+- [Tvdb Content Rating Structure](https://apis.io/json-structure/tvdb/tvdb-content-rating-structure/)
+- [Tvdb Country Structure](https://apis.io/json-structure/tvdb/tvdb-country-structure/)
+- [Tvdb Entity Structure](https://apis.io/json-structure/tvdb/tvdb-entity-structure/)
+- [Tvdb Entity Type Structure](https://apis.io/json-structure/tvdb/tvdb-entity-type-structure/)
+- [Tvdb Entity Update Structure](https://apis.io/json-structure/tvdb/tvdb-entity-update-structure/)
+- [Tvdb Episode Base Record Structure](https://apis.io/json-structure/tvdb/tvdb-episode-base-record-structure/)
+- [Tvdb Episode Extended Record Structure](https://apis.io/json-structure/tvdb/tvdb-episode-extended-record-structure/)
+- [Tvdb Favorite Record Structure](https://apis.io/json-structure/tvdb/tvdb-favorite-record-structure/)
+- [Tvdb Favorites Structure](https://apis.io/json-structure/tvdb/tvdb-favorites-structure/)
+- …and 38 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Tvdb Context](https://apis.io/jsonld/tvdb/tvdb-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [Tvdb Vocabulary](https://apis.io/vocabularies/tvdb/tvdb-vocabulary/)
+
+#### Examples (57)
+
+Example requests and responses.
+
+- [Tvdb Alias Example](https://apis.io/examples/tvdb/tvdb-alias-example/)
+- [Tvdb Artwork Base Record Example](https://apis.io/examples/tvdb/tvdb-artwork-base-record-example/)
+- [Tvdb Artwork Extended Record Example](https://apis.io/examples/tvdb/tvdb-artwork-extended-record-example/)
+- [Tvdb Artwork Status Example](https://apis.io/examples/tvdb/tvdb-artwork-status-example/)
+- [Tvdb Artwork Type Example](https://apis.io/examples/tvdb/tvdb-artwork-type-example/)
+- [Tvdb Award Base Record Example](https://apis.io/examples/tvdb/tvdb-award-base-record-example/)
+- [Tvdb Award Category Base Record Example](https://apis.io/examples/tvdb/tvdb-award-category-base-record-example/)
+- [Tvdb Award Category Extended Record Example](https://apis.io/examples/tvdb/tvdb-award-category-extended-record-example/)
+- [Tvdb Award Extended Record Example](https://apis.io/examples/tvdb/tvdb-award-extended-record-example/)
+- [Tvdb Award Nominee Base Record Example](https://apis.io/examples/tvdb/tvdb-award-nominee-base-record-example/)
+- [Tvdb Biography Example](https://apis.io/examples/tvdb/tvdb-biography-example/)
+- [Tvdb Character Example](https://apis.io/examples/tvdb/tvdb-character-example/)
+- [Tvdb Companies Example](https://apis.io/examples/tvdb/tvdb-companies-example/)
+- [Tvdb Company Example](https://apis.io/examples/tvdb/tvdb-company-example/)
+- [Tvdb Company Relation Ship Example](https://apis.io/examples/tvdb/tvdb-company-relation-ship-example/)
+- [Tvdb Company Type Example](https://apis.io/examples/tvdb/tvdb-company-type-example/)
+- [Tvdb Content Rating Example](https://apis.io/examples/tvdb/tvdb-content-rating-example/)
+- [Tvdb Entity Example](https://apis.io/examples/tvdb/tvdb-entity-example/)
+- [Tvdb Entity Type Example](https://apis.io/examples/tvdb/tvdb-entity-type-example/)
+- [Tvdb Episode Base Record Example](https://apis.io/examples/tvdb/tvdb-episode-base-record-example/)
+- [Tvdb Episode Extended Record Example](https://apis.io/examples/tvdb/tvdb-episode-extended-record-example/)
+- [Tvdb Favorite Record Example](https://apis.io/examples/tvdb/tvdb-favorite-record-example/)
+- [Tvdb Favorites Example](https://apis.io/examples/tvdb/tvdb-favorites-example/)
+- [Tvdb Gender Example](https://apis.io/examples/tvdb/tvdb-gender-example/)
+- [Tvdb Genre Base Record Example](https://apis.io/examples/tvdb/tvdb-genre-base-record-example/)
+- …and 32 more published on APIs.io
+
+#### Collections (30)
+
+Postman and Open Collection request collections.
+
+- [TVDB API V4](https://apis.io/collections/tvdb/open-tvdb/)
+- [TVDB API V4 Artwork API](https://apis.io/collections/tvdb/open-tvdb-artwork-api/)
+- [TVDB API V4 Artwork Artwork Statuses API](https://apis.io/collections/tvdb/open-tvdb-artwork-statuses-api/)
+- [TVDB API V4 Artwork Artwork Types API](https://apis.io/collections/tvdb/open-tvdb-artwork-types-api/)
+- [TVDB API V4 Artwork Award Categories API](https://apis.io/collections/tvdb/open-tvdb-award-categories-api/)
+- [TVDB API V4 Artwork Awards API](https://apis.io/collections/tvdb/open-tvdb-awards-api/)
+- [TVDB API V4 Artwork Characters API](https://apis.io/collections/tvdb/open-tvdb-characters-api/)
+- [TVDB API V4 Artwork Companies API](https://apis.io/collections/tvdb/open-tvdb-companies-api/)
+- [TVDB API V4 Artwork Content Ratings API](https://apis.io/collections/tvdb/open-tvdb-content-ratings-api/)
+- [TVDB API V4 Artwork Countries API](https://apis.io/collections/tvdb/open-tvdb-countries-api/)
+- [TVDB API V4 Artwork Entity Types API](https://apis.io/collections/tvdb/open-tvdb-entity-types-api/)
+- [TVDB API V4 Artwork Episodes API](https://apis.io/collections/tvdb/open-tvdb-episodes-api/)
+- [TVDB API V4 Artwork Favorites API](https://apis.io/collections/tvdb/open-tvdb-favorites-api/)
+- [TVDB API V4 Artwork Genders API](https://apis.io/collections/tvdb/open-tvdb-genders-api/)
+- [TVDB API V4 Artwork Genres API](https://apis.io/collections/tvdb/open-tvdb-genres-api/)
+- [TVDB API V4 Artwork InspirationTypes API](https://apis.io/collections/tvdb/open-tvdb-inspirationtypes-api/)
+- [TVDB API V4 Artwork Languages API](https://apis.io/collections/tvdb/open-tvdb-languages-api/)
+- [TVDB API V4 Artwork Lists API](https://apis.io/collections/tvdb/open-tvdb-lists-api/)
+- [TVDB API V4 Artwork Login API](https://apis.io/collections/tvdb/open-tvdb-login-api/)
+- [TVDB API V4 Artwork Movie Statuses API](https://apis.io/collections/tvdb/open-tvdb-movie-statuses-api/)
+- [TVDB API V4 Artwork Movies API](https://apis.io/collections/tvdb/open-tvdb-movies-api/)
+- [TVDB API V4 Artwork People API](https://apis.io/collections/tvdb/open-tvdb-people-api/)
+- [TVDB API V4 Artwork People Types API](https://apis.io/collections/tvdb/open-tvdb-people-types-api/)
+- [TVDB API V4 Artwork Search API](https://apis.io/collections/tvdb/open-tvdb-search-api/)
+- [TVDB API V4 Artwork Seasons API](https://apis.io/collections/tvdb/open-tvdb-seasons-api/)
+- …and 5 more published on APIs.io
+
+#### Governance rules (2)
+
+Spectral rulesets for the provider's contracts.
+
+- [TheTVDB — jsonschema rules](https://apis.io/rules/tvdb/tvdb-jsonschema-spectral-rules/)
+- [TheTVDB API Rules](https://apis.io/rules/tvdb/tvdb-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Tvdb Authentication](https://apis.io/security/tvdb/tvdb-authentication/)
+- [Tvdb Domain Security](https://apis.io/security/tvdb/tvdb-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Tvdb Plans Pricing](https://apis.io/plans/tvdb/tvdb-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Tvdb Rate Limits](https://apis.io/rate-limits/tvdb/tvdb-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Tvdb Finops](https://apis.io/finops/tvdb/tvdb-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://thetvdb.com)
 - [Documentation](https://thetvdb.com/api-information)
-- [API Reference](https://thetvdb.github.io/v4-api/)
-- [GitHub Organization](https://github.com/thetvdb)
-- [Sign Up](https://thetvdb.com/api-information/signup)
+- [API reference](https://thetvdb.github.io/v4-api/)
 - [Pricing](https://thetvdb.com/api-information)
 - [Support](https://support.thetvdb.com/)
-- [Terms of Service](https://thetvdb.com/terms)
-- [Privacy Policy](https://thetvdb.com/privacy)
-- [A P I Keys](https://www.thetvdb.com/dashboard/account/apikey)
-- [Public APIs Listing](https://github.com/public-apis/public-apis)
-- [Plans](plans/tvdb-plans-pricing.yml)
-- [Rate Limits](rate-limits/tvdb-rate-limits.yml)
-- [Fin Ops](finops/tvdb-finops.yml)
-- [Features](undefined)
-- [Tools](https://www.getpostman.com/collections/7a9397ce69ff246f74d0)
+- [Terms of service](https://thetvdb.com/terms)
+- [Privacy policy](https://thetvdb.com/privacy)
+- [GitHub](https://github.com/thetvdb)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 42.7** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 57.9 |
+| Contract governance | 27.3 |
+| Operational transparency | 26.3 |
+| Developer ergonomics | 45.2 |
+| Access clarity | 31.6 |
+
+**Agent readiness 22.7** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | mostly (partial credit) |
+
+**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tvdb/](https://apis.io/providers/tvdb/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for TheTVDB: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tvdb/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
